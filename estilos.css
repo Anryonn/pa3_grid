@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-style: italic;
+}
+main{
+    width: 100%;
+    height: 100vh;
+    /*imagen de fondo*/
+    background-image: linear-gradient(rgba(5,7,12,0.4), rgba(5,7,12,0.4)), url(img/fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+   
+}
+#contenedor{
+    width: 80%;
+  
+    /*posicionando al centro de la web*/
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+h1,h2{
+    text-align: center;
+}
+#contenedor h1{height: 50px;}
+#contenedor h2{height: 100px;}
+.menu{
+    height: 50px;
+    line-height: 50px;
+ 
+
+}
+.menu ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.menu ul li a:hover{
+    opacity: 0.5;
+}
+.web li a{
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+}
+.redes li a{
+    padding: 5px;
+    font-size: 1.5em;
+    color: white;
+}
+/*blog html*/
+#container{
+    width: 80%;
+    margin: auto;
+    text-align: justify;
+
+}
+#principal{
+    height: 1000px;
+}
+header{
+    height: 100px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+section{
+    margin-top: 150px;
+    padding: 10px;
+    margin: 10px;
+}
+article{
+    padding: 10px;
+}
+.menu.dos .web li a{
+    color: black;
+    
+}
+.menu.dos .redes li a{
+    color: black;
+    bottom: 0;
+}
+#fotos img{
+    width: 80%;
+    display: block;
+    margin: auto;
+}
+figure{
+    width: 50px;
+    float: right;
+    margin: 10px;
+}
+figure img{
+    width: 100%;
+    margin: 10px;
+    
+}
+figure img{
+    width: 100%;
+    border-radius: 50%;
+}
+#izq{
+    float: left;
+    width: 100px;
+    margin: 10px;
+}
+.menu.dos .web #blog{
+    border-bottom: black 2px solid;
+}
+/*galeria html*/
+.imagen {
+    width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid green;
+}
+#cuerpo{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+#ajustar{
+    width: 31%;
+    margin-bottom: 30px;
+}
+#ajustar img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    transition: 0.5s;
+}
+#ajustar p{
+    text-align: center;
+    font-style: italic;
+    margin-top: 10px;
+}
+#ajustar img:hover{
+    transition: 0.5s;
+    transform: scale(115%);
+}
+#contenedos #galeria{
+    border-bottom: 2px solid black;
+    /*videos html*/
+}
+.contenetres #videos{
+    border-bottom: 2px solid black;
+}
+.contenetres .menu{
+    color: black;
+}
+#palabras p{
+    text-align: center;
+}
+.video1{
+
+    display: flex;
+    justify-content: center;
+}
+h5{
+    text-align: center;
+}
+iframe{
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.67);
+margin: 10px;
+}
+#contenecuatro{
+    background: linear-gradient(to bottom, white, white, #E6C5AA, #E6C5AA);
+}
+#contenecuatro #contacto{
+    border-bottom: 2px solid black;
+}
+#cuerpesote{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    
+}
+#cuerpesote h3{
+    color:brown;
+    
+}
+.tabla{
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 20px;
+    width: 400px;
+}
+th{
+    border: 1px solid black;
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+td{
+    border: 1px solid black;
+    padding: 10px;
+}
+.formulario{
+    width: 400px;
+    margin: 20px;
+}
+.formulario input{
+    width: 55%;
+}
+.formulario textarea{
+    width: 55%;
+}
+.formulario button{
+    color:white;
+    background-color:#4B5156;
+    border:none;
+    width:100%;
+    height:30px;
+    border: 1px solid black;
+}
+#mapa{
+    border: 1px solid black;
+    margin: auto;
+    width: 70%;
+    height: 400px;
+}
+#mapa iframe{
+    margin: auto;
+}
+#contenecinco .nosotros{
+    border-bottom: 2px solid black;
+}

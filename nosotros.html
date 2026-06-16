@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nosotros</title>
+    <link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<style>
+    #cuelpo{
+        border: 1px solid black;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows:auto;
+        gap: 10px;
+        grid-template-areas: 
+         "sup       sup       sup       sup"
+        "subtitulo subtitulo subtitulo ad"
+        "texto     texto     texto     ad"
+        "imagenes  imagenes  imagenes  ad"
+        "baja      baja      baja      baja";
+    }
+    #titulo{
+        grid-area: sup;
+        text-align: center;
+        color: white;
+        background-color:peru;
+        width: 100%;
+        padding: 10px;
+        font-size: 1.5em;
+    }
+    #subtitulo{
+        border-bottom: 1px solid gold;
+        grid-area: subtitulo;
+        font-size: 1.20em;
+        padding-bottom: 10px;
+    }
+    #publicidad{
+        grid-area: ad;
+
+    }
+    #texto{
+        grid-area: texto;
+        border-bottom: 1px solid gold;
+        padding-bottom: 10px;
+    }
+    #imagenes{
+        display: flex;
+        grid-area: imagenes;
+        justify-content: space-between;
+
+    }
+    #baja{
+        grid-area: baja;
+        text-align: center;
+        color: white;
+        background-color:peru;
+        width: 100%;
+        padding: 10px;
+        font-size: 1em;
+    }
+    img{
+        padding: 5px;
+        width: 40%;
+    }
+    #publicidad img{
+        width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    }
+</style>
+</head>
+<body>
+    <div id="contenecinco">
+        <header>
+            <nav class="menu dos">
+                    <h1>Coffe Obsessed</h1>
+                    <ul class="web">
+                        <li><a href="index.html"><i class="fa-regular fa-heart"></i>INICIO</a></li>
+                        <li class="nosotros"><a href="nosotros.html"><i class="fa-solid fa-people-group"></i>NOSOTROS</a></li>
+                        <li><a href="blog.html"><i class="fa-solid fa-pencil"></i>BLOG</a></li>
+                        <li><a href="galeria.html"><i class="fa-regular fa-image"></i>GALERIA</a></li>
+                        <li  id="videos"><a href="videos.html"><i class="fa-solid fa-film"></i>VIDEOS</a></li>
+                        <li><a href="contacto.html"><i class="fa-solid fa-phone"></i>CONTACTO</a></li>
+                    </ul>
+                </nav>
+        </header>
+        <div id="cuelpo">
+            <div id="titulo"><strong>Nosotros</strong></div>
+            <div id="subtitulo"><strong>¿Quienes somos?</strong></div>
+            <div id="texto">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos, architecto! Numquam doloremque veritatis voluptate tempore corrupti! Et possimus vitae illum commodi esse, aliquam veritatis iusto atque eligendi laudantium, omnis officiis asperiores quisquam inventore. Ipsa sit iusto quibusdam voluptatem fugiat in enim natus nemo esse! Consectetur est fuga, labore cupiditate tempora deserunt quia sit iusto in nemo! Doloremque aut placeat error reiciendis, aliquam obcaecati pariatur asperiores repudiandae quod repellendus? Eos dolores iusto sunt impedit molestias ratione, excepturi porro unde error vitae fuga voluptates facilis reprehenderit optio harum quod? Voluptate vel culpa libero suscipit tempore consectetur temporibus repudiandae odit? Non, obcaecati quo! 
+                </p><br> <br>
+                <p>                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum quod explicabo deserunt est nemo suscipit optio animi, pariatur earum qui, neque enim facere sint dolor reiciendis magni expedita molestiae adipisci dolorem! Ad ipsa fugit incidunt! Aut harum temporibus, incidunt deleniti atque expedita corporis deserunt est? Voluptates ea adipisci praesentium laudantium nobis veritatis. Explicabo suscipit consequuntur optio provident cumque cupiditate recusandae eveniet quibusdam? Culpa id dignissimos tenetur magnam asperiores officia quaerat facilis possimus dolorum, repellendus veritatis excepturi ipsam illo necessitatibus vero laudantium explicabo aperiam sapiente eveniet quisquam sint error. Magni adipisci dolor laudantium! Sunt ad ab molestiae inventore facilis accusamus odit. </p>
+   </div>
+            <div id="publicidad">
+                <p>publicidad</p>
+                <img width="100%" src="https://picsum.photos/600/2000" alt="">
+            </div>
+            <div id="imagenes">
+                <img src="img/gente-negocios-trabajando-equipo-oficina_1303-22863.png" alt="">
+                <img src="img/istockphoto-1947499362-612x612.jpg" alt="">
+            </div>
+            <div id="baja">
+                Copyrigth 2024 - Todos los Derechos reservados
+            </div>
+        </div>
+        <footer>
+                <nav class="menu dos">
+                    <ul class="redes">
+                        <li><a href="https://x.com/Starbucks"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="https://www.facebook.com/starbucksperu/?locale=es_LA"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="https://www.instagram.com/coffeefit.pe/"><i class="fa-brands fa-instagram"></i></a></li>
+                       <li><a href="https://www.tiktok.com/@coffeefit.pe"><i class="fa-brands fa-tiktok"></i></a></li>
+                    </ul>
+                </nav>
+            </footer>
+    </div>
+    
+</body>
+</html>
